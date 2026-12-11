@@ -1,4 +1,4 @@
 interface:
-  display_name: "一张图看懂一个上市公司"
-  short_description: "按最新公开披露和固定四段式版面制作中文上市公司信息图"
-  default_prompt: "Use $one-image-listed-company to create a company infographic from current filings."
+  display_name: "一张图看懂上市公司"
+  short_description: "沿用小米海报的蓝金四段版式，根据公司公开披露数据生成中文信息图"
+  default_prompt: "用 $one-image-listed-company 生成一张「一张图看懂比亚迪」海报。"
